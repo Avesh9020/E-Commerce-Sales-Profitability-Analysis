@@ -1,0 +1,351 @@
+customer_id,customer_name,segment,signup_date,city,state
+C0001,Customer_0001,Consumer,2024-03-17,Pune,West Bengal
+C0002,Customer_0002,Small Business,2025-02-07,Ahmedabad,Tamil Nadu
+C0003,Customer_0003,Corporate,2025-10-12,Delhi,Maharashtra
+C0004,Customer_0004,Consumer,2024-05-30,Delhi,West Bengal
+C0005,Customer_0005,Consumer,2025-11-05,Ahmedabad,Maharashtra
+C0006,Customer_0006,Consumer,2025-03-02,Kolkata,Tamil Nadu
+C0007,Customer_0007,Consumer,2023-12-02,Hyderabad,Gujarat
+C0008,Customer_0008,Corporate,2023-09-15,Bengaluru,West Bengal
+C0009,Customer_0009,Consumer,2024-05-11,Kolkata,Karnataka
+C0010,Customer_0010,Corporate,2025-06-14,Ahmedabad,Karnataka
+C0011,Customer_0011,Consumer,2023-06-09,Chennai,Karnataka
+C0012,Customer_0012,Small Business,2025-05-01,Mumbai,Gujarat
+C0013,Customer_0013,Corporate,2024-11-20,Bengaluru,Gujarat
+C0014,Customer_0014,Consumer,2024-01-15,Bengaluru,Tamil Nadu
+C0015,Customer_0015,Consumer,2025-08-14,Delhi,Maharashtra
+C0016,Customer_0016,Consumer,2024-11-21,Bengaluru,Tamil Nadu
+C0017,Customer_0017,Consumer,2025-12-02,Ahmedabad,Tamil Nadu
+C0018,Customer_0018,Consumer,2023-10-12,Chennai,Gujarat
+C0019,Customer_0019,Consumer,2024-02-01,Chennai,Karnataka
+C0020,Customer_0020,Consumer,2023-01-12,Pune,Delhi
+C0021,Customer_0021,Consumer,2024-05-13,Chennai,Maharashtra
+C0022,Customer_0022,Consumer,2025-01-23,Kolkata,Gujarat
+C0023,Customer_0023,Consumer,2023-02-04,Chennai,Karnataka
+C0024,Customer_0024,Consumer,2024-12-27,Delhi,West Bengal
+C0025,Customer_0025,Consumer,2025-04-28,Chennai,Delhi
+C0026,Customer_0026,Corporate,2023-03-31,Pune,Delhi
+C0027,Customer_0027,Consumer,2025-02-14,Mumbai,Gujarat
+C0028,Customer_0028,Consumer,2024-08-27,Ahmedabad,Telangana
+C0029,Customer_0029,Consumer,2025-08-27,Delhi,Maharashtra
+C0030,Customer_0030,Consumer,2025-10-18,Kolkata,Delhi
+C0031,Customer_0031,Consumer,2024-02-22,Mumbai,Gujarat
+C0032,Customer_0032,Consumer,2023-04-25,Delhi,Gujarat
+C0033,Customer_0033,Consumer,2024-09-08,Hyderabad,Karnataka
+C0034,Customer_0034,Small Business,2025-04-05,Bengaluru,West Bengal
+C0035,Customer_0035,Small Business,2024-02-17,Hyderabad,Telangana
+C0036,Customer_0036,Corporate,2024-12-29,Chennai,Maharashtra
+C0037,Customer_0037,Consumer,2025-10-17,Mumbai,Tamil Nadu
+C0038,Customer_0038,Consumer,2025-01-30,Chennai,West Bengal
+C0039,Customer_0039,Corporate,2024-11-06,Bengaluru,West Bengal
+C0040,Customer_0040,Consumer,2024-04-01,Delhi,Karnataka
+C0041,Customer_0041,Consumer,2025-07-08,Bengaluru,Delhi
+C0042,Customer_0042,Consumer,2023-07-11,Pune,Delhi
+C0043,Customer_0043,Consumer,2025-01-08,Bengaluru,Karnataka
+C0044,Customer_0044,Small Business,2025-09-04,Pune,Gujarat
+C0045,Customer_0045,Consumer,2025-10-05,Bengaluru,Delhi
+C0046,Customer_0046,Corporate,2023-04-06,Ahmedabad,Telangana
+C0047,Customer_0047,Consumer,2024-10-24,Pune,Maharashtra
+C0048,Customer_0048,Consumer,2023-02-06,Mumbai,West Bengal
+C0049,Customer_0049,Consumer,2023-10-06,Chennai,West Bengal
+C0050,Customer_0050,Consumer,2023-08-05,Kolkata,Telangana
+C0051,Customer_0051,Small Business,2025-05-16,Chennai,Delhi
+C0052,Customer_0052,Corporate,2025-05-22,Hyderabad,West Bengal
+C0053,Customer_0053,Small Business,2023-03-03,Chennai,Tamil Nadu
+C0054,Customer_0054,Small Business,2024-08-18,Delhi,Maharashtra
+C0055,Customer_0055,Consumer,2024-12-29,Ahmedabad,Maharashtra
+C0056,Customer_0056,Small Business,2024-02-01,Bengaluru,West Bengal
+C0057,Customer_0057,Consumer,2024-11-29,Hyderabad,Karnataka
+C0058,Customer_0058,Consumer,2025-11-08,Delhi,West Bengal
+C0059,Customer_0059,Consumer,2023-06-26,Delhi,Karnataka
+C0060,Customer_0060,Consumer,2024-01-31,Pune,West Bengal
+C0061,Customer_0061,Consumer,2024-03-20,Chennai,Tamil Nadu
+C0062,Customer_0062,Consumer,2023-03-17,Mumbai,Gujarat
+C0063,Customer_0063,Corporate,2023-09-22,Kolkata,Maharashtra
+C0064,Customer_0064,Consumer,2024-03-30,Mumbai,West Bengal
+C0065,Customer_0065,Consumer,2024-12-18,Hyderabad,Tamil Nadu
+C0066,Customer_0066,Consumer,2025-01-04,Ahmedabad,Karnataka
+C0067,Customer_0067,Consumer,2025-04-30,Mumbai,Karnataka
+C0068,Customer_0068,Corporate,2023-05-24,Bengaluru,Maharashtra
+C0069,Customer_0069,Consumer,2025-06-03,Mumbai,Telangana
+C0070,Customer_0070,Small Business,2025-12-28,Hyderabad,West Bengal
+C0071,Customer_0071,Corporate,2024-01-31,Kolkata,Delhi
+C0072,Customer_0072,Consumer,2025-11-14,Mumbai,Karnataka
+C0073,Customer_0073,Consumer,2025-08-05,Bengaluru,Gujarat
+C0074,Customer_0074,Corporate,2025-06-09,Pune,Gujarat
+C0075,Customer_0075,Corporate,2024-07-22,Ahmedabad,Karnataka
+C0076,Customer_0076,Corporate,2025-11-28,Hyderabad,Telangana
+C0077,Customer_0077,Corporate,2023-04-19,Pune,Telangana
+C0078,Customer_0078,Consumer,2025-12-01,Pune,Tamil Nadu
+C0079,Customer_0079,Consumer,2025-07-23,Pune,Gujarat
+C0080,Customer_0080,Consumer,2024-02-02,Delhi,Tamil Nadu
+C0081,Customer_0081,Corporate,2024-09-25,Ahmedabad,Gujarat
+C0082,Customer_0082,Corporate,2025-01-02,Kolkata,West Bengal
+C0083,Customer_0083,Consumer,2023-08-23,Chennai,West Bengal
+C0084,Customer_0084,Consumer,2024-10-19,Ahmedabad,Delhi
+C0085,Customer_0085,Consumer,2025-01-20,Delhi,West Bengal
+C0086,Customer_0086,Consumer,2024-08-10,Chennai,Delhi
+C0087,Customer_0087,Corporate,2025-10-29,Ahmedabad,West Bengal
+C0088,Customer_0088,Corporate,2025-08-11,Pune,Maharashtra
+C0089,Customer_0089,Small Business,2024-05-06,Hyderabad,West Bengal
+C0090,Customer_0090,Consumer,2025-07-01,Chennai,Tamil Nadu
+C0091,Customer_0091,Consumer,2023-06-19,Bengaluru,Karnataka
+C0092,Customer_0092,Corporate,2025-08-03,Bengaluru,Tamil Nadu
+C0093,Customer_0093,Corporate,2025-03-05,Mumbai,Karnataka
+C0094,Customer_0094,Consumer,2024-09-25,Chennai,Telangana
+C0095,Customer_0095,Corporate,2023-01-29,Hyderabad,Tamil Nadu
+C0096,Customer_0096,Consumer,2023-12-05,Kolkata,Telangana
+C0097,Customer_0097,Consumer,2024-05-14,Delhi,Delhi
+C0098,Customer_0098,Consumer,2024-05-25,Pune,Delhi
+C0099,Customer_0099,Consumer,2023-08-05,Mumbai,Maharashtra
+C0100,Customer_0100,Consumer,2025-12-29,Bengaluru,West Bengal
+C0101,Customer_0101,Consumer,2024-03-20,Delhi,Tamil Nadu
+C0102,Customer_0102,Corporate,2025-05-25,Delhi,Telangana
+C0103,Customer_0103,Consumer,2023-06-16,Pune,Karnataka
+C0104,Customer_0104,Consumer,2023-04-01,Kolkata,Delhi
+C0105,Customer_0105,Small Business,2024-12-14,Kolkata,West Bengal
+C0106,Customer_0106,Consumer,2023-02-08,Chennai,Delhi
+C0107,Customer_0107,Consumer,2023-06-22,Bengaluru,Karnataka
+C0108,Customer_0108,Corporate,2024-10-14,Kolkata,West Bengal
+C0109,Customer_0109,Consumer,2025-01-23,Hyderabad,West Bengal
+C0110,Customer_0110,Consumer,2025-12-17,Kolkata,Telangana
+C0111,Customer_0111,Consumer,2024-04-20,Delhi,Telangana
+C0112,Customer_0112,Consumer,2024-03-31,Pune,Tamil Nadu
+C0113,Customer_0113,Small Business,2025-04-08,Hyderabad,Tamil Nadu
+C0114,Customer_0114,Corporate,2025-06-13,Chennai,Gujarat
+C0115,Customer_0115,Corporate,2025-10-21,Bengaluru,Gujarat
+C0116,Customer_0116,Small Business,2024-01-22,Chennai,Maharashtra
+C0117,Customer_0117,Corporate,2023-12-14,Delhi,Delhi
+C0118,Customer_0118,Consumer,2023-07-09,Hyderabad,Tamil Nadu
+C0119,Customer_0119,Small Business,2024-05-19,Hyderabad,Telangana
+C0120,Customer_0120,Consumer,2025-04-03,Hyderabad,Karnataka
+C0121,Customer_0121,Corporate,2025-07-17,Delhi,Telangana
+C0122,Customer_0122,Small Business,2025-07-22,Delhi,Delhi
+C0123,Customer_0123,Consumer,2023-05-14,Chennai,Gujarat
+C0124,Customer_0124,Consumer,2023-02-27,Mumbai,Telangana
+C0125,Customer_0125,Consumer,2024-11-15,Chennai,Maharashtra
+C0126,Customer_0126,Consumer,2024-11-02,Bengaluru,Delhi
+C0127,Customer_0127,Corporate,2023-06-22,Pune,Gujarat
+C0128,Customer_0128,Corporate,2025-03-25,Hyderabad,Karnataka
+C0129,Customer_0129,Consumer,2023-03-21,Mumbai,Gujarat
+C0130,Customer_0130,Consumer,2025-06-04,Pune,West Bengal
+C0131,Customer_0131,Consumer,2023-07-22,Mumbai,Maharashtra
+C0132,Customer_0132,Consumer,2025-02-02,Kolkata,Delhi
+C0133,Customer_0133,Consumer,2023-02-16,Kolkata,Karnataka
+C0134,Customer_0134,Consumer,2024-10-17,Ahmedabad,Maharashtra
+C0135,Customer_0135,Small Business,2024-04-15,Kolkata,Gujarat
+C0136,Customer_0136,Consumer,2025-08-28,Chennai,Maharashtra
+C0137,Customer_0137,Consumer,2025-11-01,Kolkata,Delhi
+C0138,Customer_0138,Corporate,2025-01-05,Delhi,Tamil Nadu
+C0139,Customer_0139,Consumer,2025-02-22,Hyderabad,Maharashtra
+C0140,Customer_0140,Small Business,2025-08-25,Chennai,West Bengal
+C0141,Customer_0141,Small Business,2023-12-24,Pune,Maharashtra
+C0142,Customer_0142,Consumer,2025-08-29,Ahmedabad,Gujarat
+C0143,Customer_0143,Consumer,2024-10-29,Ahmedabad,Gujarat
+C0144,Customer_0144,Consumer,2024-01-08,Ahmedabad,Karnataka
+C0145,Customer_0145,Consumer,2025-10-28,Pune,Gujarat
+C0146,Customer_0146,Consumer,2024-11-06,Pune,Telangana
+C0147,Customer_0147,Consumer,2023-03-31,Pune,Delhi
+C0148,Customer_0148,Consumer,2024-11-28,Pune,Delhi
+C0149,Customer_0149,Consumer,2024-06-23,Ahmedabad,Tamil Nadu
+C0150,Customer_0150,Consumer,2025-01-01,Ahmedabad,Tamil Nadu
+C0151,Customer_0151,Small Business,2025-05-18,Mumbai,Delhi
+C0152,Customer_0152,Consumer,2023-02-10,Chennai,West Bengal
+C0153,Customer_0153,Consumer,2025-01-09,Hyderabad,Tamil Nadu
+C0154,Customer_0154,Consumer,2024-05-16,Kolkata,Karnataka
+C0155,Customer_0155,Small Business,2025-08-16,Kolkata,Gujarat
+C0156,Customer_0156,Consumer,2025-07-17,Delhi,Delhi
+C0157,Customer_0157,Corporate,2024-04-05,Ahmedabad,Tamil Nadu
+C0158,Customer_0158,Corporate,2025-01-01,Delhi,Delhi
+C0159,Customer_0159,Consumer,2025-01-21,Chennai,Telangana
+C0160,Customer_0160,Corporate,2025-07-13,Chennai,Maharashtra
+C0161,Customer_0161,Consumer,2025-06-27,Delhi,Gujarat
+C0162,Customer_0162,Corporate,2024-01-25,Ahmedabad,Delhi
+C0163,Customer_0163,Corporate,2025-06-01,Delhi,Maharashtra
+C0164,Customer_0164,Consumer,2023-09-13,Kolkata,Tamil Nadu
+C0165,Customer_0165,Consumer,2024-12-09,Mumbai,Maharashtra
+C0166,Customer_0166,Corporate,2024-03-25,Kolkata,Gujarat
+C0167,Customer_0167,Consumer,2023-01-10,Bengaluru,Delhi
+C0168,Customer_0168,Consumer,2025-04-03,Ahmedabad,Telangana
+C0169,Customer_0169,Consumer,2025-03-08,Ahmedabad,West Bengal
+C0170,Customer_0170,Consumer,2025-05-26,Hyderabad,Tamil Nadu
+C0171,Customer_0171,Corporate,2025-10-25,Pune,Delhi
+C0172,Customer_0172,Consumer,2025-10-12,Bengaluru,Gujarat
+C0173,Customer_0173,Consumer,2024-01-09,Chennai,Tamil Nadu
+C0174,Customer_0174,Consumer,2025-12-24,Ahmedabad,Karnataka
+C0175,Customer_0175,Corporate,2023-05-26,Delhi,Maharashtra
+C0176,Customer_0176,Consumer,2023-08-12,Bengaluru,West Bengal
+C0177,Customer_0177,Corporate,2023-06-26,Hyderabad,Gujarat
+C0178,Customer_0178,Consumer,2025-05-02,Chennai,Karnataka
+C0179,Customer_0179,Small Business,2023-03-04,Pune,Delhi
+C0180,Customer_0180,Consumer,2025-04-06,Pune,Telangana
+C0181,Customer_0181,Consumer,2025-03-05,Hyderabad,Tamil Nadu
+C0182,Customer_0182,Consumer,2024-11-19,Hyderabad,Maharashtra
+C0183,Customer_0183,Small Business,2023-04-15,Delhi,Tamil Nadu
+C0184,Customer_0184,Small Business,2024-05-25,Ahmedabad,West Bengal
+C0185,Customer_0185,Consumer,2024-01-20,Pune,Delhi
+C0186,Customer_0186,Corporate,2024-02-09,Chennai,Tamil Nadu
+C0187,Customer_0187,Corporate,2025-04-02,Bengaluru,Maharashtra
+C0188,Customer_0188,Consumer,2024-06-01,Chennai,Delhi
+C0189,Customer_0189,Consumer,2024-04-20,Mumbai,Tamil Nadu
+C0190,Customer_0190,Consumer,2024-12-09,Mumbai,Telangana
+C0191,Customer_0191,Consumer,2025-02-09,Hyderabad,Gujarat
+C0192,Customer_0192,Small Business,2025-11-12,Delhi,Delhi
+C0193,Customer_0193,Small Business,2025-09-23,Mumbai,Gujarat
+C0194,Customer_0194,Corporate,2024-11-07,Pune,Delhi
+C0195,Customer_0195,Consumer,2024-12-14,Chennai,Telangana
+C0196,Customer_0196,Consumer,2023-03-24,Chennai,Gujarat
+C0197,Customer_0197,Corporate,2024-04-01,Hyderabad,Karnataka
+C0198,Customer_0198,Small Business,2023-01-01,Ahmedabad,Maharashtra
+C0199,Customer_0199,Small Business,2023-02-20,Ahmedabad,Karnataka
+C0200,Customer_0200,Corporate,2024-11-15,Bengaluru,Tamil Nadu
+C0201,Customer_0201,Corporate,2024-12-17,Hyderabad,Telangana
+C0202,Customer_0202,Consumer,2024-03-24,Kolkata,Karnataka
+C0203,Customer_0203,Consumer,2025-05-30,Bengaluru,Delhi
+C0204,Customer_0204,Small Business,2024-05-02,Kolkata,Tamil Nadu
+C0205,Customer_0205,Consumer,2023-02-03,Ahmedabad,Tamil Nadu
+C0206,Customer_0206,Consumer,2023-04-05,Hyderabad,Karnataka
+C0207,Customer_0207,Consumer,2025-12-31,Kolkata,Karnataka
+C0208,Customer_0208,Corporate,2023-06-03,Hyderabad,Telangana
+C0209,Customer_0209,Consumer,2023-09-07,Hyderabad,Maharashtra
+C0210,Customer_0210,Consumer,2024-11-04,Ahmedabad,Karnataka
+C0211,Customer_0211,Consumer,2024-03-13,Bengaluru,West Bengal
+C0212,Customer_0212,Corporate,2023-04-28,Bengaluru,Karnataka
+C0213,Customer_0213,Corporate,2025-02-09,Hyderabad,Gujarat
+C0214,Customer_0214,Consumer,2023-09-25,Mumbai,Delhi
+C0215,Customer_0215,Corporate,2025-12-13,Delhi,West Bengal
+C0216,Customer_0216,Consumer,2023-08-24,Ahmedabad,West Bengal
+C0217,Customer_0217,Consumer,2024-01-24,Delhi,Gujarat
+C0218,Customer_0218,Corporate,2025-09-16,Delhi,Gujarat
+C0219,Customer_0219,Corporate,2025-02-01,Bengaluru,Tamil Nadu
+C0220,Customer_0220,Corporate,2024-02-05,Bengaluru,Maharashtra
+C0221,Customer_0221,Corporate,2024-09-15,Mumbai,Delhi
+C0222,Customer_0222,Consumer,2025-02-05,Delhi,Telangana
+C0223,Customer_0223,Consumer,2025-07-07,Delhi,West Bengal
+C0224,Customer_0224,Consumer,2025-05-02,Hyderabad,Telangana
+C0225,Customer_0225,Consumer,2024-07-31,Bengaluru,Karnataka
+C0226,Customer_0226,Consumer,2023-03-16,Delhi,Karnataka
+C0227,Customer_0227,Small Business,2024-03-10,Chennai,Telangana
+C0228,Customer_0228,Consumer,2023-04-13,Mumbai,Karnataka
+C0229,Customer_0229,Small Business,2025-02-02,Kolkata,Maharashtra
+C0230,Customer_0230,Corporate,2025-01-07,Chennai,Gujarat
+C0231,Customer_0231,Corporate,2025-03-16,Chennai,Karnataka
+C0232,Customer_0232,Consumer,2023-04-08,Kolkata,Tamil Nadu
+C0233,Customer_0233,Consumer,2025-03-08,Ahmedabad,Karnataka
+C0234,Customer_0234,Consumer,2025-05-08,Ahmedabad,Delhi
+C0235,Customer_0235,Consumer,2024-03-10,Mumbai,Maharashtra
+C0236,Customer_0236,Corporate,2024-03-22,Chennai,Delhi
+C0237,Customer_0237,Consumer,2023-09-06,Delhi,Delhi
+C0238,Customer_0238,Consumer,2023-06-15,Bengaluru,Tamil Nadu
+C0239,Customer_0239,Corporate,2025-09-10,Mumbai,Maharashtra
+C0240,Customer_0240,Consumer,2025-10-16,Hyderabad,Maharashtra
+C0241,Customer_0241,Small Business,2024-06-25,Kolkata,Maharashtra
+C0242,Customer_0242,Small Business,2025-01-28,Chennai,Maharashtra
+C0243,Customer_0243,Small Business,2023-03-22,Mumbai,Maharashtra
+C0244,Customer_0244,Consumer,2023-05-13,Pune,Tamil Nadu
+C0245,Customer_0245,Consumer,2025-03-07,Pune,Karnataka
+C0246,Customer_0246,Small Business,2025-06-18,Ahmedabad,Delhi
+C0247,Customer_0247,Consumer,2023-05-18,Kolkata,Maharashtra
+C0248,Customer_0248,Small Business,2023-07-03,Bengaluru,West Bengal
+C0249,Customer_0249,Small Business,2025-02-23,Delhi,Karnataka
+C0250,Customer_0250,Corporate,2025-09-10,Bengaluru,Karnataka
+C0251,Customer_0251,Consumer,2023-03-10,Bengaluru,Delhi
+C0252,Customer_0252,Consumer,2024-06-29,Bengaluru,Tamil Nadu
+C0253,Customer_0253,Corporate,2023-02-22,Kolkata,Telangana
+C0254,Customer_0254,Consumer,2023-07-24,Bengaluru,Telangana
+C0255,Customer_0255,Consumer,2023-05-06,Hyderabad,Karnataka
+C0256,Customer_0256,Consumer,2023-02-12,Kolkata,Gujarat
+C0257,Customer_0257,Small Business,2023-04-21,Hyderabad,Gujarat
+C0258,Customer_0258,Corporate,2025-01-30,Kolkata,Delhi
+C0259,Customer_0259,Consumer,2025-04-27,Ahmedabad,Telangana
+C0260,Customer_0260,Consumer,2023-04-05,Mumbai,Karnataka
+C0261,Customer_0261,Consumer,2025-06-18,Pune,Tamil Nadu
+C0262,Customer_0262,Small Business,2023-12-26,Bengaluru,Telangana
+C0263,Customer_0263,Consumer,2025-06-18,Ahmedabad,Karnataka
+C0264,Customer_0264,Consumer,2023-10-08,Mumbai,Karnataka
+C0265,Customer_0265,Small Business,2024-10-28,Pune,Maharashtra
+C0266,Customer_0266,Corporate,2023-04-03,Chennai,Tamil Nadu
+C0267,Customer_0267,Corporate,2024-11-02,Delhi,Maharashtra
+C0268,Customer_0268,Corporate,2023-03-02,Hyderabad,Delhi
+C0269,Customer_0269,Consumer,2024-09-25,Chennai,Maharashtra
+C0270,Customer_0270,Consumer,2025-12-10,Kolkata,West Bengal
+C0271,Customer_0271,Corporate,2025-10-25,Pune,Maharashtra
+C0272,Customer_0272,Corporate,2024-08-26,Chennai,West Bengal
+C0273,Customer_0273,Corporate,2024-11-12,Delhi,Telangana
+C0274,Customer_0274,Small Business,2024-06-17,Ahmedabad,Gujarat
+C0275,Customer_0275,Consumer,2025-04-17,Pune,Karnataka
+C0276,Customer_0276,Consumer,2024-10-06,Chennai,West Bengal
+C0277,Customer_0277,Corporate,2023-08-21,Hyderabad,Tamil Nadu
+C0278,Customer_0278,Corporate,2024-06-07,Hyderabad,Maharashtra
+C0279,Customer_0279,Corporate,2023-12-12,Mumbai,West Bengal
+C0280,Customer_0280,Corporate,2025-12-05,Chennai,Tamil Nadu
+C0281,Customer_0281,Small Business,2024-06-29,Bengaluru,Gujarat
+C0282,Customer_0282,Consumer,2025-03-04,Chennai,Gujarat
+C0283,Customer_0283,Consumer,2023-09-06,Ahmedabad,Maharashtra
+C0284,Customer_0284,Consumer,2023-02-16,Pune,Delhi
+C0285,Customer_0285,Consumer,2023-08-02,Pune,Maharashtra
+C0286,Customer_0286,Consumer,2023-08-27,Ahmedabad,Telangana
+C0287,Customer_0287,Consumer,2025-12-15,Chennai,West Bengal
+C0288,Customer_0288,Consumer,2023-12-16,Ahmedabad,Karnataka
+C0289,Customer_0289,Consumer,2023-04-17,Delhi,Delhi
+C0290,Customer_0290,Consumer,2025-04-10,Kolkata,Maharashtra
+C0291,Customer_0291,Consumer,2023-02-17,Ahmedabad,Tamil Nadu
+C0292,Customer_0292,Consumer,2023-12-03,Hyderabad,Delhi
+C0293,Customer_0293,Corporate,2025-11-15,Ahmedabad,West Bengal
+C0294,Customer_0294,Consumer,2025-03-14,Pune,Delhi
+C0295,Customer_0295,Consumer,2023-01-08,Hyderabad,West Bengal
+C0296,Customer_0296,Consumer,2024-09-16,Pune,Maharashtra
+C0297,Customer_0297,Corporate,2024-12-19,Mumbai,West Bengal
+C0298,Customer_0298,Consumer,2023-10-30,Bengaluru,Delhi
+C0299,Customer_0299,Corporate,2024-09-30,Pune,Tamil Nadu
+C0300,Customer_0300,Consumer,2023-02-25,Hyderabad,Gujarat
+C0301,Customer_0301,Consumer,2024-12-26,Mumbai,Delhi
+C0302,Customer_0302,Consumer,2024-06-09,Pune,West Bengal
+C0303,Customer_0303,Consumer,2024-04-18,Delhi,Gujarat
+C0304,Customer_0304,Corporate,2023-01-28,Ahmedabad,West Bengal
+C0305,Customer_0305,Corporate,2023-03-19,Bengaluru,Tamil Nadu
+C0306,Customer_0306,Small Business,2023-12-31,Pune,West Bengal
+C0307,Customer_0307,Consumer,2024-10-27,Mumbai,Maharashtra
+C0308,Customer_0308,Consumer,2024-06-09,Delhi,Karnataka
+C0309,Customer_0309,Corporate,2024-11-29,Chennai,Delhi
+C0310,Customer_0310,Consumer,2025-06-01,Mumbai,Karnataka
+C0311,Customer_0311,Consumer,2025-10-27,Ahmedabad,West Bengal
+C0312,Customer_0312,Consumer,2025-10-23,Mumbai,Tamil Nadu
+C0313,Customer_0313,Consumer,2025-07-07,Delhi,Delhi
+C0314,Customer_0314,Small Business,2025-01-19,Mumbai,West Bengal
+C0315,Customer_0315,Corporate,2023-12-29,Delhi,Gujarat
+C0316,Customer_0316,Corporate,2025-03-16,Pune,Telangana
+C0317,Customer_0317,Consumer,2025-01-08,Kolkata,West Bengal
+C0318,Customer_0318,Consumer,2025-11-04,Delhi,Karnataka
+C0319,Customer_0319,Consumer,2024-04-29,Delhi,Delhi
+C0320,Customer_0320,Consumer,2023-01-28,Bengaluru,Karnataka
+C0321,Customer_0321,Consumer,2024-12-14,Delhi,Delhi
+C0322,Customer_0322,Corporate,2025-11-28,Delhi,West Bengal
+C0323,Customer_0323,Corporate,2023-03-27,Chennai,Maharashtra
+C0324,Customer_0324,Consumer,2023-05-06,Kolkata,Gujarat
+C0325,Customer_0325,Small Business,2025-03-22,Pune,West Bengal
+C0326,Customer_0326,Corporate,2024-06-20,Ahmedabad,Karnataka
+C0327,Customer_0327,Consumer,2023-05-25,Bengaluru,Telangana
+C0328,Customer_0328,Consumer,2023-01-25,Chennai,Telangana
+C0329,Customer_0329,Consumer,2023-03-08,Hyderabad,Tamil Nadu
+C0330,Customer_0330,Consumer,2023-08-21,Kolkata,Delhi
+C0331,Customer_0331,Consumer,2023-04-19,Pune,Karnataka
+C0332,Customer_0332,Corporate,2023-04-21,Pune,Tamil Nadu
+C0333,Customer_0333,Consumer,2023-08-16,Hyderabad,Karnataka
+C0334,Customer_0334,Consumer,2023-04-21,Ahmedabad,Delhi
+C0335,Customer_0335,Consumer,2023-02-03,Delhi,West Bengal
+C0336,Customer_0336,Consumer,2024-09-14,Chennai,West Bengal
+C0337,Customer_0337,Corporate,2025-01-17,Mumbai,Telangana
+C0338,Customer_0338,Corporate,2024-08-17,Bengaluru,West Bengal
+C0339,Customer_0339,Consumer,2024-02-29,Mumbai,West Bengal
+C0340,Customer_0340,Consumer,2024-09-04,Hyderabad,Maharashtra
+C0341,Customer_0341,Consumer,2024-11-22,Pune,Telangana
+C0342,Customer_0342,Consumer,2023-11-11,Ahmedabad,Tamil Nadu
+C0343,Customer_0343,Consumer,2025-05-26,Pune,Gujarat
+C0344,Customer_0344,Consumer,2024-10-23,Bengaluru,Maharashtra
+C0345,Customer_0345,Consumer,2023-10-04,Pune,Tamil Nadu
+C0346,Customer_0346,Consumer,2024-09-15,Pune,Delhi
+C0347,Customer_0347,Corporate,2024-05-30,Bengaluru,Maharashtra
+C0348,Customer_0348,Consumer,2025-04-22,Chennai,Tamil Nadu
+C0349,Customer_0349,Consumer,2023-12-16,Chennai,Delhi
+C0350,Customer_0350,Corporate,2025-04-02,Bengaluru,Telangana

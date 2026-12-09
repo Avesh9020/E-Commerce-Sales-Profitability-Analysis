@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Laptop,Electronics,65000,11700.0
+P002,Smartphone,Electronics,28000,6160.0
+P003,Headphones,Electronics,2500,875.0
+P004,Keyboard,Electronics,1800,720.0
+P005,Monitor,Electronics,15000,3750.0
+P006,Mouse,Electronics,900,378.0
+P007,Office Chair,Furniture,8500,2550.0
+P008,Desk,Furniture,12000,3360.0
+P009,Bookshelf,Furniture,6500,2080.0
+P010,Table Lamp,Furniture,1800,720.0
+P011,Notebook Pack,Stationery,350,175.0
+P012,Pen Set,Stationery,250,137.5
+P013,Printer,Electronics,12000,2400.0
+P014,USB Drive,Electronics,700,280.0
+P015,Backpack,Accessories,2200,836.0
+P016,Water Bottle,Accessories,800,360.0
+P017,Calculator,Stationery,900,360.0
+P018,Paper Ream,Stationery,450,157.5
+P019,Tablet,Electronics,22000,5060.0
+P020,Power Bank,Electronics,1800,666.0
+P021,Sofa,Furniture,28000,7000.0
+P022,Dining Set,Furniture,35000,7000.0
+P023,Wall Clock,Accessories,1200,540.0
+P024,Desk Organizer,Stationery,650,273.0
+P025,Camera,Electronics,42000,7560.0
+P026,Router,Electronics,3200,960.0
+P027,Gaming Console,Electronics,38000,6080.0
+P028,Fitness Band,Accessories,4500,1350.0
+P029,Curtains,Furniture,2800,980.0
+P030,Storage Box,Accessories,900,360.0
