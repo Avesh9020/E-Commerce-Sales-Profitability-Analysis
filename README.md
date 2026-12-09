@@ -51,6 +51,6 @@ Use the analysis to test targeted offers rather than blanket discounts, prioriti
 
 ### 2. Executive Overview
 
-![Executive Overview](05_Images/executive-overview.png)
+Ecommerce_Analytics_Portfolio/05_Images/product-regional-analysis.png
 
 
